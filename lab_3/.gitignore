@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.trace/
+.coverage
+htmlcov/
+triangles.db
+*.db
+tmp*/
